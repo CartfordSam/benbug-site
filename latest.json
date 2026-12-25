@@ -1,15 +1,15 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "notes": "",
-  "pub_date": "2026-12-24T00:21:55Z",
+  "pub_date": "2026-12-25T06:02:14Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZ3RjR25zRDhtRElXWENLbUlYaEkvWktiVDRYTFdkNXdMS2ZRVWVtY2JYdDFncVprSm0xdHBqVkxsaHFKd3VCa0tFQVVac1ZMQXFFcU9qekFTOEszQWFUUHQxZWk2QkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcwNDEwCWZpbGU6QmVuQnVnLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMApiQ2EzaVBRRVpzSW1FTWVvbStLakVDOW9sMFhhdld1Tmw3d29XaUhhQi91cG15cU1KWGhCT01UK2NtR0RVV3VGRVZGM2d4STd1ZnA0M3FzNjFtTHJEUT09Cg==",
-      "url": "https://github.com/CartfordSam/benbug-site/releases/download/v0.1.0/BenBug_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZ3RjR25zRDhtREJNN3dNSnVhMDFxTkw4UWE2cEdIZ0ZpVmNFczFxVGxGM2U2SUJDbldkaFhWRmdjVlVaZkY1bjJYVm9LNGd6V0xqT201MktrQVBhcmpDY0g1RlM3Qnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTc4NTAzCWZpbGU6QmVuQnVnLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMAppMTBPam5aMXl1clVkT3V1Y042WE9jbDY2RWFwUW9WTEI4VXdNalM4alZaT1U5dklHSGZzYkF3UUhReWJkWEY2cUxhTGVJa3ZzZTNoYStrQzlWRXdDdz09Cg==",
+      "url": "https://github.com/CartfordSam/benbug-site/releases/download/v0.2.0/BenBug_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZ3RjR25zRDhtREEvdU8vN2RDWi9lZ0U0MEVxNytnYzc1YnZUQzBENGR5QlU3NVdQaTIxcHlnY1Q2VlZHODB5SEhYcGNHTlloSjAreGJqNlJ5VjBCaHhOSUZ5WkxMZWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcxNTYyCWZpbGU6QmVuQnVnXzAuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMAo1UGcrSWF3OXMyRWNMT1pYVXh0Z0gvL09KU000RkpBeDIxV3NpWi9EZGcxL1NiVXdKQU5MQnFVN3pLS0VwdkdJL1A5QlVSR0JZVGlRM2d6QVJ2aUtEUT09Cg==",
-      "url": "https://github.com/CartfordSam/benbug-site/releases/download/v0.1.0/BenBug_0.1.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZ3RjR25zRDhtRE9rNmh4d21PTGM2TFFucjdObDRhZzZjM1FmWnR0MFdvdXBKdjNDV01wZFRuRW91bWw5clZRdU9Mc3BRdXFoaDZKcndjaC9zWUNCdDdZT0hRU2g0c0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTc3ODcwCWZpbGU6QmVuQnVnXzAuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMAo4NXh1N1NYeDg1NjF4MzI5THhsV2R6dThmN1N4T25IVTBUOFl6ZHdKWUtDUlZ1elN5TGZoenFkNWh5cmlDQzN0TnIzOTBKS0IvQ2ZuNDRGMXQ3bzFBdz09Cg==",
+      "url": "https://github.com/CartfordSam/benbug-site/releases/download/v0.2.0/BenBug_0.2.0_x64-setup.exe"
     }
   }
 }
