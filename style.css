@@ -100,7 +100,7 @@ code { font: 600 .84em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 /* sections */
 section { padding-block: 72px; }
 .panel { background: var(--panel); border-block: var(--bw) solid var(--line); }
-.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 48px 56px; }
 .features > div { display: grid; gap: 14px; align-content: start; }
 .features h2 { font-size: 28px; }
 
@@ -112,7 +112,7 @@ section { padding-block: 72px; }
 .dl h3 { font-size: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .dl h4 { margin: 6px 0 -8px; font: 700 17px var(--disp); }
 ol, ul { margin: 0; padding-left: 1.3em; } li + li { margin-top: 5px; }
-.facts { margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.facts { margin-top: 40px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 56px; }
 .facts h3 { margin-bottom: 8px; font-size: 19px; } .facts p { font-size: 16px; }
 
 .credits { margin: 28px 0 0; border-top: var(--bw) solid var(--line); }
