@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en" data-theme="lavender">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BenBug: bughouse engine and analysis</title>
+<meta name="description" content="A desktop bughouse engine for Mac and Windows. Play, analyse and review games with one search across both boards.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a class="brand" href="index.html"><img src="icon.svg" alt="" width="40" height="40">BenBug</a>
+  <nav aria-label="Main">
+    <a href="index.html#features">Features</a>
+    <a href="index.html#download">Download</a>
+    <a href="changelog.html">Changelog</a>
+  </nav>
+  <button class="btn icon" id="theme" type="button" aria-label="Switch theme" hidden>
+    <svg class="sun" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24">
+      <mask id="moonmask"><rect x="-6" y="-6" width="36" height="36" fill="white"/><circle class="cut" cx="14.5" cy="9.5" r="9" fill="black"/></mask>
+      <g mask="url(#moonmask)"><circle class="core" cx="12" cy="12" r="9" fill="currentColor"/></g>
+      <path class="rays" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M19 12h3M16.95 16.95l2.12 2.12M12 19v3M7.05 16.95l-2.12 2.12M5 12H2M7.05 7.05 4.93 4.93M12 5V2M16.95 7.05l2.12-2.12"/>
+    </svg>
+  </button>
+</header>
+<main id="main">
+<div class="wrap hero">
+  <div class="pitch">
+    <h1>A bughouse engine that plays both boards at once</h1>
+    <div class="side">
+      <p>BenBug is a desktop app for playing, analysing and reviewing bughouse. One search covers both boards, all four clocks and the pieces passing between them.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/CartfordSam/benbug-site/releases/latest/download/BenBug-macos-arm64.dmg">Download for Mac</a>
+        <a class="btn" href="https://github.com/CartfordSam/benbug-site/releases/latest/download/BenBug-windows-x64-setup.exe">Windows preview</a>
+      </div>
+      <p class="small muted">Free. Apple Silicon, macOS 13.4 or later; Windows 10/11 x64. <a href="#download">Read the first-launch steps.</a></p>
+    </div>
+  </div>
+
+  <div class="table" role="group" aria-label="Illustration: White on board A captures a knight, which goes to their partner, Black on board B">
+    <div>
+      <div class="seat orange"><i></i>Black A <span class="clock on">1:52</span></div>
+      <svg class="board" viewBox="0 0 400 400" role="img" aria-label="Board A after 1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Bxc6">
+<path class="d" d="M50 0h50v50h-50zM150 0h50v50h-50zM250 0h50v50h-50zM350 0h50v50h-50zM0 50h50v50h-50zM100 50h50v50h-50zM200 50h50v50h-50zM300 50h50v50h-50zM50 100h50v50h-50zM150 100h50v50h-50zM250 100h50v50h-50zM350 100h50v50h-50zM0 150h50v50h-50zM100 150h50v50h-50zM200 150h50v50h-50zM300 150h50v50h-50zM50 200h50v50h-50zM150 200h50v50h-50zM250 200h50v50h-50zM350 200h50v50h-50zM0 250h50v50h-50zM100 250h50v50h-50zM200 250h50v50h-50zM300 250h50v50h-50zM50 300h50v50h-50zM150 300h50v50h-50zM250 300h50v50h-50zM350 300h50v50h-50zM0 350h50v50h-50zM100 350h50v50h-50zM200 350h50v50h-50zM300 350h50v50h-50z"/>
+<rect class="last" x="50" y="150" width="50" height="50"/>
+<rect class="last" x="100" y="100" width="50" height="50"/>
+<text class="b" x="25" y="39">♜&#xFE0E;</text>
+<text class="b" x="125" y="39">♝&#xFE0E;</text>
+<text class="b" x="175" y="39">♛&#xFE0E;</text>
+<text class="b" x="225" y="39">♚&#xFE0E;</text>
+<text class="b" x="275" y="39">♝&#xFE0E;</text>
+<text class="b" x="325" y="39">♞&#xFE0E;</text>
+<text class="b" x="375" y="39">♜&#xFE0E;</text>
+<text class="b" x="75" y="89">♟&#xFE0E;</text>
+<text class="b" x="125" y="89">♟&#xFE0E;</text>
+<text class="b" x="175" y="89">♟&#xFE0E;</text>
+<text class="b" x="275" y="89">♟&#xFE0E;</text>
+<text class="b" x="325" y="89">♟&#xFE0E;</text>
+<text class="b" x="375" y="89">♟&#xFE0E;</text>
+<text class="b" x="25" y="139">♟&#xFE0E;</text>
+<text class="w" x="125" y="139">♝&#xFE0E;</text>
+<text class="b" x="225" y="189">♟&#xFE0E;</text>
+<text class="w" x="225" y="239">♟&#xFE0E;</text>
+<text class="w" x="275" y="289">♞&#xFE0E;</text>
+<text class="w" x="25" y="339">♟&#xFE0E;</text>
+<text class="w" x="75" y="339">♟&#xFE0E;</text>
+<text class="w" x="125" y="339">♟&#xFE0E;</text>
+<text class="w" x="175" y="339">♟&#xFE0E;</text>
+<text class="w" x="275" y="339">♟&#xFE0E;</text>
+<text class="w" x="325" y="339">♟&#xFE0E;</text>
+<text class="w" x="375" y="339">♟&#xFE0E;</text>
+<text class="w" x="25" y="389">♜&#xFE0E;</text>
+<text class="w" x="75" y="389">♞&#xFE0E;</text>
+<text class="w" x="125" y="389">♝&#xFE0E;</text>
+<text class="w" x="175" y="389">♛&#xFE0E;</text>
+<text class="w" x="225" y="389">♚&#xFE0E;</text>
+<text class="w" x="375" y="389">♜&#xFE0E;</text>
+</svg>
+      <div class="seat blue"><i></i>White A <span class="clock">1:49</span></div>
+    </div>
+    <div class="lane">
+      <span class="piece" aria-hidden="true">&#9822;&#xFE0E;</span>
+      <svg class="arrow" aria-hidden="true" viewBox="0 0 150 22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h140M134 3l10 8-10 8"/></svg>
+      <b>Bxc6 on board A</b>
+      <span class="muted">Black on board B now has a knight to drop.</span>
+    </div>
+    <div>
+      <div class="seat orange"><i></i>White B <span class="clock">1:51</span></div>
+      <svg class="board" viewBox="0 0 400 400" role="img" aria-label="Board B after 1.e4 e5 2.Nc3 Nf6 3.Bc4, seen from Black's side">
+<path class="d" d="M50 0h50v50h-50zM150 0h50v50h-50zM250 0h50v50h-50zM350 0h50v50h-50zM0 50h50v50h-50zM100 50h50v50h-50zM200 50h50v50h-50zM300 50h50v50h-50zM50 100h50v50h-50zM150 100h50v50h-50zM250 100h50v50h-50zM350 100h50v50h-50zM0 150h50v50h-50zM100 150h50v50h-50zM200 150h50v50h-50zM300 150h50v50h-50zM50 200h50v50h-50zM150 200h50v50h-50zM250 200h50v50h-50zM350 200h50v50h-50zM0 250h50v50h-50zM100 250h50v50h-50zM200 250h50v50h-50zM300 250h50v50h-50zM50 300h50v50h-50zM150 300h50v50h-50zM250 300h50v50h-50zM350 300h50v50h-50zM0 350h50v50h-50zM100 350h50v50h-50zM200 350h50v50h-50zM300 350h50v50h-50z"/>
+<rect class="last" x="100" y="0" width="50" height="50"/>
+<rect class="last" x="250" y="150" width="50" height="50"/>
+<text class="b" x="375" y="389">♜&#xFE0E;</text>
+<text class="b" x="325" y="389">♞&#xFE0E;</text>
+<text class="b" x="275" y="389">♝&#xFE0E;</text>
+<text class="b" x="225" y="389">♛&#xFE0E;</text>
+<text class="b" x="175" y="389">♚&#xFE0E;</text>
+<text class="b" x="125" y="389">♝&#xFE0E;</text>
+<text class="b" x="25" y="389">♜&#xFE0E;</text>
+<text class="b" x="375" y="339">♟&#xFE0E;</text>
+<text class="b" x="325" y="339">♟&#xFE0E;</text>
+<text class="b" x="275" y="339">♟&#xFE0E;</text>
+<text class="b" x="225" y="339">♟&#xFE0E;</text>
+<text class="b" x="125" y="339">♟&#xFE0E;</text>
+<text class="b" x="75" y="339">♟&#xFE0E;</text>
+<text class="b" x="25" y="339">♟&#xFE0E;</text>
+<text class="b" x="125" y="289">♞&#xFE0E;</text>
+<text class="b" x="175" y="239">♟&#xFE0E;</text>
+<text class="w" x="275" y="189">♝&#xFE0E;</text>
+<text class="w" x="175" y="189">♟&#xFE0E;</text>
+<text class="w" x="275" y="139">♞&#xFE0E;</text>
+<text class="w" x="375" y="89">♟&#xFE0E;</text>
+<text class="w" x="325" y="89">♟&#xFE0E;</text>
+<text class="w" x="275" y="89">♟&#xFE0E;</text>
+<text class="w" x="225" y="89">♟&#xFE0E;</text>
+<text class="w" x="125" y="89">♟&#xFE0E;</text>
+<text class="w" x="75" y="89">♟&#xFE0E;</text>
+<text class="w" x="25" y="89">♟&#xFE0E;</text>
+<text class="w" x="375" y="39">♜&#xFE0E;</text>
+<text class="w" x="275" y="39">♝&#xFE0E;</text>
+<text class="w" x="225" y="39">♛&#xFE0E;</text>
+<text class="w" x="175" y="39">♚&#xFE0E;</text>
+<text class="w" x="75" y="39">♞&#xFE0E;</text>
+<text class="w" x="25" y="39">♜&#xFE0E;</text>
+</svg>
+      <div class="seat blue"><i></i>Black B <span class="clock on">1:47</span></div>
+    </div>
+  </div>
+</div>
+
+<section class="panel" id="features">
+  <div class="wrap">
+    <div class="feature">
+      <div>
+        <h2>Play any seats you like</h2>
+        <p>Take one seat, a team or all four, and the engine fills the rest. Either board can move whenever its player is ready, as in a real game.</p>
+        <p>Engine seats can move instantly or take human-like time. The timing model was fitted on about 1.7 million moves by FICS players rated 1800 and up at 2+0, so recaptures come fast and harder decisions use clock.</p>
+      </div>
+      <!-- Replace each .shot figure with <img> once captured, about 1400 by 900. -->
+      <figure class="shot"><b>Screenshot to come</b>A live game, both boards</figure>
+    </div>
+    <div class="feature flip">
+      <div>
+        <h2>Analyse without a limit</h2>
+        <p>The analysis board searches until you stop it or it reaches the memory cap you set. Each board lists its top options with visit counts and scores, beside a bar for each team&rsquo;s chances.</p>
+        <p>You can also score the position with the clock lead ignored.</p>
+      </div>
+      <figure class="shot"><b>Screenshot to come</b>The analysis board with top options</figure>
+    </div>
+    <div class="feature">
+      <div>
+        <h2>Review whole games</h2>
+        <p>Paste a chess.com bughouse link and both boards are merged into one timeline. BPGN files and saved games open too.</p>
+        <p>Every recorded move is judged, with inaccuracies, mistakes and blunders marked on an evaluation graph, in the move list and on the boards. Try a variation, or play on from any position against the engine.</p>
+      </div>
+      <figure class="shot"><b>Screenshot to come</b>A game review with its evaluation graph</figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap search">
+    <h2>Sitting is a move</h2>
+    <div>
+      <p>BenBug treats waiting as a real option and gives the reason: your partner is about to win a piece, a piece is on its way, or the other board should move first.</p>
+      <p>It also warns about cross-board tactics, such as a capture that hands your opponents a mating drop.</p>
+      <p>The search is a guided tree search over both boards together, built on HiveMind&rsquo;s <code>twin-s-clock</code> network. On Apple Silicon it looks at about 6,000&ndash;10,000 positions a second on the analysis board. Windows runs on the CPU for now and is much slower: expect an engine move to take 2&ndash;4 seconds at the default setting.</p>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="download">
+  <div class="wrap">
+    <h2>Download</h2>
+    <div class="downloads">
+      <div class="dl">
+        <h3>Mac</h3>
+        <p>macOS 13.4 or later on Apple Silicon. There is no Intel build. About 16 MB.</p>
+        <a class="btn primary" href="https://github.com/CartfordSam/benbug-site/releases/latest/download/BenBug-macos-arm64.dmg">Download for Mac</a>
+        <h4>First launch</h4>
+        <p class="small">The app isn&rsquo;t notarized by Apple yet, so macOS blocks it the first time.</p>
+        <ol class="small">
+          <li>Open the disk image and drag BenBug to Applications.</li>
+          <li>Open BenBug once, then close the warning.</li>
+          <li>Go to System Settings &rarr; Privacy &amp; Security and choose Open Anyway.</li>
+        </ol>
+      </div>
+      <div class="dl">
+        <h3>Windows <span class="tag">Preview</span></h3>
+        <p>Windows 10 or 11, x64. About 11 MB. Tested only on automated build machines so far, not on a physical PC.</p>
+        <a class="btn primary" href="https://github.com/CartfordSam/benbug-site/releases/latest/download/BenBug-windows-x64-setup.exe">Download for Windows</a>
+        <h4>First launch</h4>
+        <p class="small">The installer isn&rsquo;t signed yet, so SmartScreen may stop it.</p>
+        <ol class="small">
+          <li>Run the installer.</li>
+          <li>If SmartScreen appears, choose More info, then Run anyway.</li>
+          <li>If your PC lacks the WebView2 runtime, the installer downloads it.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="facts">
+      <div><h3>Updates</h3><p>BenBug checks this site when it starts. If there is a new version, it asks before installing.</p></div>
+      <div><h3>Internet use</h3><p>Only chess.com imports and the update check need a connection. The engine runs on your computer.</p></div>
+      <div><h3>Saved games</h3><p>Mac: <code>~/Library/Application Support/com.cartford.benbug/games</code><br>Windows: <code>%APPDATA%\com.cartford.benbug\games</code></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="credits">
+  <div class="wrap">
+    <h2>Source and credits</h2>
+    <p style="margin-top:16px">BenBug is licensed under GPL-3.0-or-later. The source for each version is attached to <a href="https://github.com/CartfordSam/benbug-site/releases/latest">its release</a>.</p>
+    <dl class="credits">
+      <div><dt>Neural network</dt><dd><a href="https://huggingface.co/aminwoo/bughouse-twin-s-clock">twin-s-clock</a> by aminwoo, from the HiveMind project (MIT)</dd></div>
+      <div><dt>Game data</dt><dd>FICS games from <a href="https://www.bughouse-db.org">bughouse-db.org</a>, used for the timing model and testing</dd></div>
+      <div><dt>Chess rules</dt><dd>shakmaty and python-chess (GPL-3.0)</dd></div>
+      <div><dt>Fonts</dt><dd>Bricolage Grotesque, Figtree and Noto Sans Symbols 2 (SIL Open Font License 1.1)</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>BenBug is free software, GPL-3.0-or-later.</span>
+    <a href="https://github.com/CartfordSam/benbug-site/releases/latest">Releases and source</a>
+    <a href="changelog.html">Changelog</a>
+  </div>
+</footer>
+</body>
+</html>

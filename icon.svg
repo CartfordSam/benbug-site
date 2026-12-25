@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- BenBug: two boards, a piece handed from one to the other. Direction C: lavender, ink lines, offset shadows. -->
+  <rect x="124" y="124" width="800" height="800" rx="176" fill="#1d1b2e"/>
+  <rect x="100" y="100" width="800" height="800" rx="176" fill="#a39fd6" stroke="#1d1b2e" stroke-width="20"/>
+
+  <!-- left board -->
+  <rect x="202" y="364" width="280" height="280" rx="26" fill="#1d1b2e"/>
+  <g>
+    <rect x="182" y="344" width="280" height="280" rx="26" fill="#ffffff"/>
+    <path d="M322 344h114a26 26 0 0 1 26 26v114H322zM182 484h140v140H208a26 26 0 0 1-26-26z" fill="#3557e0"/>
+    <rect x="182" y="344" width="280" height="280" rx="26" fill="none" stroke="#1d1b2e" stroke-width="18"/>
+  </g>
+
+  <!-- right board -->
+  <rect x="558" y="364" width="280" height="280" rx="26" fill="#1d1b2e"/>
+  <g>
+    <rect x="538" y="344" width="280" height="280" rx="26" fill="#ffffff"/>
+    <path d="M678 344h114a26 26 0 0 1 26 26v114H678zM538 484h140v140H564a26 26 0 0 1-26-26z" fill="#ff9a1f"/>
+    <rect x="538" y="344" width="280" height="280" rx="26" fill="none" stroke="#1d1b2e" stroke-width="18"/>
+  </g>
+
+  <!-- the pawn in the lane between them -->
+  <g transform="translate(500 470) scale(1.55)">
+    <g transform="translate(10 10)" fill="#1d1b2e">
+      <circle cx="0" cy="-58" r="44"/>
+      <path d="M-34-22h68l-14 22c18 22 34 50 40 84H-60c6-34 22-62 40-84z"/>
+      <rect x="-74" y="78" width="148" height="40" rx="14"/>
+    </g>
+    <g fill="#ffffff" stroke="#1d1b2e" stroke-width="16" stroke-linejoin="round">
+      <path d="M-34-22h68l-14 22c18 22 34 50 40 84H-60c6-34 22-62 40-84z"/>
+      <circle cx="0" cy="-58" r="44"/>
+      <rect x="-74" y="78" width="148" height="40" rx="14"/>
+    </g>
+  </g>
+</svg>
